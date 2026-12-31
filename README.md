@@ -20,7 +20,7 @@
       <br>
       <b>　INT</b>　　
       <br>
-       <sup>Valorant ,GSGW ,the100lines ,dr12v3UDG , etcc</sup> 　
+       <sup>Valorant ,GSGW ,SilverPalace ,Detroit:bh , Mk1 </sup> 　
        <br>
       <b>　　　　　Before interact　　　</b>　　　
       <br>
